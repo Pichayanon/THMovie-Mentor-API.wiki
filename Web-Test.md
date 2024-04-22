@@ -18,8 +18,8 @@ To verify the functionality, usability, and responsiveness of the web applicatio
 ### 1. View All Movies on Home Page
 To verify that the home page correctly displays all movie cards upon initial load.
 
-* #### Test Case 1.1 Verify that all movies are displayed on the home page when the application is accessed.
-  * Test Step
+* #### Test Case 1.1 Verify that all movies are displayed properly on the home page upon accessing the website.
+  * Test Steps
      1. Open the web application in a browser.
      2. Observe the home page for the display of movie cards.
   * Expected Result - All movie cards should be visible and displayed in an organized manner as soon as the home page loads. 
@@ -27,12 +27,36 @@ To verify that the home page correctly displays all movie cards upon initial loa
 ### 2. View All Movies on Home Page
 To verify that the search functionality is effective and responsive.
 
-* #### Test Case 2.1 Enter a movie name in the search bar and verify that relevant results appear without error.
-  * Test Step
-     1. Locate and interact with the search bar at the top of the home page.
-     2. Enter the name of a known movie.
-     3. Submit the search query.
+* #### Test Case 2.1 Verify the functionality of the search bar when entering a complete movie name.
+  * Test Steps
+     1. Enter a complete name of a movie into the search bar.
+     2. Observe the responsiveness and accuracy of the search results.
   * Expected Result - The page should display movie cards that match the search query, showing only those relevant to the entered movie name.
+
+* #### Test Case 2.2 Verify the functionality of the search bar when entering a partial movie name.
+  * Test Steps
+     1. Enter a partial name of a movie into the search bar.
+     2. Observe the responsiveness and accuracy of the search results.
+  * Expected Result - The page should display movie cards that match the search query, showing only those relevant to the entered movie name.
+
+### 3. View Movie Detail
+To verify that clicking on a movie card opens a detailed view of the movie.
+
+* #### Test Case 3.1 Verify that clicking on any movie card redirects to a page displaying comprehensive movie information.
+  * Test Steps
+     1. Click on any movie card on the home page.
+     2. Observe the responsiveness and accuracy of movie details.
+  * Expected Result - The movie card should display the information about the movie.
+
+### 4.  Filter the Movies
+To verify that functionality of the filter page can filter movies based on specified criteria.
+
+* #### Test Case 4.1  Verify that applying various filters like genre, gender, age, platform, and year correctly affects the movie list displayed.
+  * Test Steps
+     1. Navigate to the filter page.
+     3. Select and apply various filters.
+     2. Observe the responsiveness and accuracy of list movies.
+  * Expected Result - The movies displayed after applying filters should align strictly with the selected criteria.
 
 ## Test Execution
 1. Automated tests will be written and executed for each endpoint using the specified test cases.
