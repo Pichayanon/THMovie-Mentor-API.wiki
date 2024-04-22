@@ -1,5 +1,5 @@
 ## Web Test
-To verify the functionality, usability, and responsiveness of the web application designed to display movie cards on the home page, enable movie search by name, provide detailed movie information upon clicking a movie card, and allow filtering by genre, gender, age, platform, and year.
+To verify the functionality, usability, and responsiveness of the web application designed to display movie cards on the home page, enable movie search by name, provide detailed movie information upon clicking a movie card, and allow filtering by genre, gender, age, platform, and release year.
 
 ## Scope
 1. Testing will cover the entire web interface, focusing on user interactions and data correctness.
@@ -11,8 +11,8 @@ To verify the functionality, usability, and responsiveness of the web applicatio
 3. JMeter for performance testing.
 
 ## Test Environment
-1. MacBook Air M2 2023, 15 inch - macOS Ventura 13.5.1 - Safari - Wifi
-2. MacBook Air M2 2022, 13 inch - macOS Sonoma 14.3.1 - Chrome - Wifi
+1. MacBook Air M2 2023, 15 inch - macOS Ventura 13.5.1 - Safari - WiFi
+2. MacBook Air M2 2022, 13 inch - macOS Sonoma 14.3.1 - Chrome - WiFi
 
 ## Test Scenario
 ### 1. View All Movies on Home Page
@@ -51,7 +51,7 @@ To verify that clicking on a movie card opens a detailed view of the movie.
 ### 4. Filter the Movies
 To verify that functionality of the filter page can filter movies based on specified criteria.
 
-* #### Test Case 4.1  Verify that applying various filters like genre, gender, age, platform, and year correctly affects the movie list displayed.
+* #### Test Case 4.1  Verify that applying various filters like genre, gender, age, platform, and release year correctly affects the movie list displayed.
   * Test Steps
      1. Navigate to the filter page.
      3. Select and apply various filters.
