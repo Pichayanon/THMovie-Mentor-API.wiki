@@ -24,7 +24,7 @@ To verify that the home page correctly displays all movie cards upon initial loa
      2. Observe the home page for the display of movie cards.
   * Expected Result - All movie cards should be visible and displayed in an organized manner as soon as the home page loads. 
 
-### 2. View All Movies on Home Page
+### 2. Search Functionality
 To verify that the search functionality is effective and responsive.
 
 * #### Test Case 2.1 Verify the functionality of the search bar when entering a complete movie name.
@@ -48,7 +48,7 @@ To verify that clicking on a movie card opens a detailed view of the movie.
      2. Observe the responsiveness and accuracy of movie details.
   * Expected Result - The movie card should display the information about the movie.
 
-### 4.  Filter the Movies
+### 4. Filter the Movies
 To verify that functionality of the filter page can filter movies based on specified criteria.
 
 * #### Test Case 4.1  Verify that applying various filters like genre, gender, age, platform, and year correctly affects the movie list displayed.
