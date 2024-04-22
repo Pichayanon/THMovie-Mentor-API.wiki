@@ -1,7 +1,7 @@
-# API Test
+## API Test
 To validate the functionality and performance of the Thai Movie Information API, ensuring that it accurately fetches and displays movie details, lists of movies by various filters, and platform availability as specified in the requirements.
 
-## Scope
+## Scopes
 1. Testing will cover all endpoints exposed by the API.
 2. Functional testing will be performed on each endpoint to verify the correct responses are returned for a variety of input values.
 
