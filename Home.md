@@ -1,1 +1,1 @@
-* [https://github.com/Pichayanon/THMovie-Mentor-API/wiki/API-Test](API Test)
+* [API Test](https://github.com/Pichayanon/THMovie-Mentor-API/wiki/API-Test)
