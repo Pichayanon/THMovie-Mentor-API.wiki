@@ -1,11 +1,11 @@
 ## API Test
 To validate the functionality and performance of the Thai Movie Information API, ensuring that it accurately fetches and displays movie details, lists of movies by various filters, and platform availability as specified in the requirements.
 
-## Scopes
+## Scope
 1. Testing will cover all endpoints exposed by the API.
 2. Functional testing will be performed on each endpoint to verify the correct responses are returned for a variety of input values.
 
-## Tools
+## Tool
 1. Unittest for automate testing.
 2. Postman for manual testing.
 3. JMeter for performance testing.
@@ -14,7 +14,7 @@ To validate the functionality and performance of the Thai Movie Information API,
 1. MacBook Air M2 2023, 15 inch - macOS Ventura 13.5.1 - Safari - Wifi
 2. MacBook Air M2 2022, 13 inch - macOS Sonoma 14.3.1 - Chrome - Wifi
 
-## Test Scenarios
+## Test Scenario
 ### 1. Retrieve All Movies
 To verify that the API can return a list of all available movies.
 
@@ -66,3 +66,8 @@ To verify the API return lists of platform where movies are available.
 * #### Test Case 4.1 - Verify request platform where available
   * Test Steps - Send a GET request to `/TH-Movie/movies/{movie_id}/platform` with a valid movie ID.
   * Expected Result - List of platforms where the movie is available.
+
+## Test Execution
+1. Automated tests will be written and executed for each endpoint using the specified test cases.
+2. Manual testing will also be conducted particularly for scenarios that might involve complex user interactions.
+3. Performance tests will be conducted after functional tests confirm the correctness of the API responses.
