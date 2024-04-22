@@ -36,27 +36,27 @@ To verify the API correctly filters movies by various criteria.
 
 * #### Test Case 3.1 - Filter by Actor
   * Description: Get movies featuring a specific actor.
-  * Step: Send a GET request to `/TH-Movie/movies/actor/{actor_id}` with a actor ID.
+  * Step: Send a GET request to `/TH-Movie/movies/actor/{actor_id}` with a known actor ID.
   * Expected Result: List of movies with the specified actor.
  
 * #### Test Case 3.2 - Filter by Release Year
   * Description: Get movies featuring a specific release year.
-  * Step: Send a GET request to `/TH-Movie/movies/year/{year}` with a release year.
+  * Step: Send a GET request to `/TH-Movie/movies/year/{year}` with a known release year.
   * Expected Result: List of movies with the specified release year.
 
 * #### Test Case 3.3 - Filter by Gender
   * Description: Get movies featuring a specific gender.
-  * Step: Send a GET request to `/TH-Movie/movies/gender/{gender}` with a gender.
+  * Step: Send a GET request to `/TH-Movie/movies/gender/{gender}` with a known gender.
   * Expected Result: List of movies with the specified gender.
 
 * #### Test Case 3.4 - Filter by Age
   * Description: Get movies featuring a specific age.
-  * Step: Send a GET request to `/TH-Movie/movies/age/{age}` with a age.
+  * Step: Send a GET request to `/TH-Movie/movies/age/{age}` with a known age.
   * Expected Result: List of movies with the specified age.
 
 * #### Test Case 3.5 - Filter by Platform
   * Description: Get movies featuring a specific platform.
-  * Step: Send a GET request to `/TH-Movie/movies/platform/{platform_id}` with a platform ID.
+  * Step: Send a GET request to `/TH-Movie/movies/platform/{platform_id}` with a known platform ID.
   * Expected Result: List of movies with the specified age.
 
 ### 4. Retrieve Platform Availability
