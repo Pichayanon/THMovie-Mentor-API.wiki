@@ -1,4 +1,4 @@
-# Document of testing
+# Testing Report
 [Software Testing Document](https://github.com/user-attachments/files/19044162/Software.Testing.Document.pdf)
 
 [Test Scenario and Test Case (.xlsx) ](https://github.com/user-attachments/files/19044166/Test.Scenario.and.Test.Case.xlsx)
